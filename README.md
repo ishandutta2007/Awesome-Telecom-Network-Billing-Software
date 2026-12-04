@@ -1,6 +1,14 @@
-# Awesome-Telecom-Network-Billing-Software
+![Awesome Telecom Network & Billing Software](./assets/banner.svg)
 
-## Top Telecom Network & Billing Software Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 📡 Awesome-Telecom-Network-Billing-Software
+
+## 🌐 Top Telecom Network & Billing Software Ecosystem
 
 
 
@@ -28,79 +36,42 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+- [☁️ SaaS/Hosted Platforms](#saashosted-platforms)
 
-- [How to Contribute](#how-to-contribute)
+- [🛠️ Open-Source GitHub Projects](#open-source-github-projects)
 
-- [Disclaimer](#disclaimer)
+- [🤝 How to Contribute](#how-to-contribute)
 
+- [⭐ Star History](#star-history)
 
+- [💖 Support](#support)
 
-## SaaS/Hosted Platforms
-
-
-
-- **[Oracle Communications (BRM & Network Applications)](https://oracle.com)**  
-
-  Enterprise telecom Billing and Revenue Management (BRM), Online Charging System (OCS), and cloud-native 5G core and OSS/BSS suite.
+- [⚠️ Disclaimer](#disclaimer)
 
 
 
-- **[Amdocs](https://amdocs.com)**  
+## 📊 Sector Overview & Market Dynamics
 
-  Cloud-native BSS/OSS and network automation platform delivering convergent charging, catalog-driven order management, and 5G monetization for CSPs.
+The global telecom billing and revenue management (BRM) market is estimated at **$21.5B–$24.6B** across 2025–2026 (within a broader **$66B–$70B+** BSS/OSS ecosystem), growing at ~8.2%–10.4% CAGR driven by 5G monetization, real-time charging, and cloud-native transformation. The sector is **moderately concentrated** at the top—where a small group of legacy enterprise giants (Oracle, Ericsson, Amdocs, CSG, Netcracker) hold major Tier-1/Tier-2 operator contracts—while featuring a **fragmented competitive fringe** of agile, cloud-native SaaS specialists targeting MVNOs, ISPs, and niche monetization.
 
+## ☁️ SaaS/Hosted Platforms
 
-
-- **[Netcracker](https://netcracker.com)**  
-
-  End-to-end digital BSS/OSS and cloud-native telecom management suite covering revenue management, service orchestration, and network slicing.
-
-
-
-- **[Ericsson Charging & BSS](https://ericsson.com)**  
-
-  Carrier-grade convergent charging, billing, and catalog management platform built to monetize 5G, IoT, and enterprise telecom services at scale.
-
-
-
-- **[CSG (Ascendon & Singleview)](https://csgi.com)**  
-
-  Cloud-native revenue management and digital monetization platform supporting real-time convergent rating, billing, and partner settlement.
-
-
-
-- **[Cerillion](https://cerillion.com)**  
-
-  Pre-integrated enterprise BSS/OSS SaaS suite offering convergent charging, CRM, product catalog, interconnect billing, and mediation.
-
-
-
-- **[Hansen Technologies](https://hansencx.com)**  
-
-  Cloud-native catalog-driven BSS/OSS platform specializing in telecom billing, CPQ, service provisioning, and multi-play monetization.
-
-
-
-- **[Subex](https://subex.com)**  
-
-  Telecom revenue assurance, fraud management, partner settlement, and network analytics platform powered by AI-driven HyperSense.
-
-
-
-- **[Comarch](https://comarch.com)**  
-
-  Comprehensive telecom BSS/OSS and network management suite featuring convergent billing, mediation, fault management, and field service automation.
-
-
-
-- **[Optiva](https://optiva.com)**  
-
-  Cloud-native telecom revenue management platform providing real-time Online Charging Systems (OCS) and convergent BSS on public and private clouds.
+| Platform | Description | Company Size (Revenue) | Pricing | Free Tier / Trial |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Communications (BRM & Network Applications)](https://oracle.com)** | Enterprise telecom Billing and Revenue Management (BRM), Online Charging System (OCS), and cloud-native 5G core and OSS/BSS suite. | ~$57.4B (Oracle Corp FY25) | Enterprise BYOL / annual subscription via Oracle Cloud & AWS Marketplace private offer (no public list price; typically $100K+/yr+ enterprise contracts) | No free-forever tier; 30-day Oracle Cloud Free Tier ($300 credit) for OCI infrastructure, BRM requires sales-led PoC |
+| **[Ericsson Charging & BSS](https://ericsson.com)** | Carrier-grade convergent charging, billing, and catalog management platform built to monetize 5G, IoT, and enterprise telecom services at scale. | ~$24.19B (FY25) | Enterprise multi-year license / usage-based by subscriber & TPS (no public list price; carrier-scale RFP) | No free-forever tier; vendor-led sandbox/PoC available for qualified operators |
+| **[Amdocs](https://amdocs.com)** | Cloud-native BSS/OSS and network automation platform delivering convergent charging, catalog-driven order management, and 5G monetization for CSPs. | ~$4.53B (FY25) | Enterprise SaaS / AWS Marketplace Private Offer (no public list price; multi-year CSP contracts) | No free-forever tier; 7–90 day AWS Marketplace SaaS trial on eligible modules (AWS infra billed separately) |
+| **[CSG (Ascendon & Singleview)](https://csgi.com)** | Cloud-native revenue management and digital monetization platform supporting real-time convergent rating, billing, and partner settlement. | ~$1.22B (FY25) | Enterprise SaaS subscription & transaction-volume tiers (no public list price; quote-based) | No free-forever tier; sales-led demo & guided PoC environment |
+| **[Netcracker](https://netcracker.com)** | End-to-end digital BSS/OSS and cloud-native telecom management suite covering revenue management, service orchestration, and network slicing. | ~$1B+ est. (NEC subsidiary) | Enterprise multi-year license / managed SaaS (no public list price; carrier RFP) | No free-forever tier; vendor-managed PoC for qualified CSPs |
+| **[Comarch](https://comarch.com)** | Comprehensive telecom BSS/OSS and network management suite featuring convergent billing, mediation, fault management, and field service automation. | ~$430M (PLN 1.71B, 2025) | Enterprise license / managed cloud subscription (no public list price; quote-based) | No free-forever tier; sales-led demo & custom PoC |
+| **[Hansen Technologies](https://hansencx.com)** | Cloud-native catalog-driven BSS/OSS platform specializing in telecom billing, CPQ, service provisioning, and multi-play monetization. | ~$255M (A$392.5M, FY25) | Enterprise subscription / subscriber-tier licensing (no public list price; quote-based) | No free-forever tier; sales-led demo & evaluation |
+| **[Cerillion](https://cerillion.com)** | Pre-integrated enterprise BSS/OSS SaaS suite offering convergent charging, CRM, product catalog, interconnect billing, and mediation. | ~$58M (£45.4M, FY25) | Enterprise SaaS / perpetual + maintenance (no public list price; typically multi-year telco contracts) | No free-forever tier; sales-led demo & PoC |
+| **[Optiva](https://optiva.com)** | Cloud-native telecom revenue management platform providing real-time Online Charging Systems (OCS) and convergent BSS on public and private clouds. | ~$44M–$48M (FY25) | Cloud-native SaaS / subscriber & TPS-based tiers (no public list price; quote-based) | No free-forever tier; sales-led cloud sandbox / PoC |
+| **[Subex](https://subex.com)** | Telecom revenue assurance, fraud management, partner settlement, and network analytics platform powered by AI-driven HyperSense. | ~$33M–$35M (₹271 Cr, FY25) | Enterprise SaaS / annual subscription by data volume & modules (no public list price; quote-based) | No free-forever tier; sales-led demo & HyperSense PoC |
 
 
 
@@ -250,7 +221,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -268,7 +239,20 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Telecom-Network-Billing-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Telecom-Network-Billing-Software&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Telecom-Network-Billing-Software**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new projects
+- 📢 **Sharing** it with your network
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## ⚠️ Disclaimer
 
 
 
